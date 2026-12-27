@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 206" width="840" height="206" role="img" aria-labelledby="t d">
+<title id="t">Terminal: kubectl get engineer ibn-abbas -o wide</title>
+<desc id="d">ibn-abbas, Senior DevOps Engineer, 13+ years in IT, clouds OCI, Azure, GCP and Huawei, certified CKAD and OCI DevOps Professional, status Running.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:14px}
+.h{fill:#8b949e}.w{fill:#f0f6fc}.g{fill:#3fb950}.b{fill:#79c0ff}.o{fill:#ffa657}.p{fill:#d2a8ff}
+.c{animation:k 1.1s steps(1) infinite}@keyframes k{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+</style>
+<rect x=".5" y=".5" width="839" height="205" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 37V12.500A11.500 11.500 0 0 1 12.500 1H827.500A11.500 11.500 0 0 1 839 12.500V37Z" fill="#161b22"/>
+<path d="M1 37.500H839" stroke="#30363d"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="420" y="24" text-anchor="middle" class="h" style="font-size:12px">ibn-abbas@riyadh: ~</text>
+<text x="24" y="72"><tspan class="g">$</tspan><tspan class="w" dx="9">kubectl get engineer ibn-abbas -o wide</tspan></text>
+<g class="h"><text x="24" y="108">NAME</text><text x="124" y="108">ROLE</text><text x="282" y="108">IT-AGE</text><text x="358" y="108">CLOUDS</text><text x="558" y="108">CERTS</text><text x="736" y="108">STATUS</text></g>
+<text x="24" y="136" class="w">ibn-abbas</text><text x="124" y="136" class="b">Senior DevOps</text><text x="282" y="136" class="o">13y+</text><text x="358" y="136" class="o">OCI,Azure,GCP,Huawei</text><text x="558" y="136" class="p">CKAD,OCI-DevOps-Pro</text><circle cx="741" cy="131" r="4" fill="#3fb950"/><text x="752" y="136" class="g">Running</text>
+<text x="24" y="176" class="g">$</text><rect class="c" x="42" y="163" width="9" height="17" fill="#f0f6fc"/>
+</svg>
