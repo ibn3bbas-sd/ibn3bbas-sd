@@ -50,17 +50,23 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 
 ## 🌍 Open source and community
 
-**Kubernetes documentation, Arabic localization (SIG Docs)**, pull requests in review:
+<!-- OSS:START -->
+**[Kubernetes documentation, Arabic localization (SIG Docs)](https://github.com/kubernetes/website)**
 
-- [#63007](https://github.com/kubernetes/website/pull/63007): Running Multiple Instances of Your App tutorial
-- [#62794](https://github.com/kubernetes/website/pull/62794): Performing a Rolling Update tutorial
-- [#62146](https://github.com/kubernetes/website/pull/62146): Using Minikube to Create a Cluster tutorial
+🔄 In review:
 
-**Headlamp, the Kubernetes web UI (Kubernetes SIGs)**, Arabic interface, pull requests in review:
+- [#63007](https://github.com/kubernetes/website/pull/63007): Running Multiple Instances of Your App
+- [#62794](https://github.com/kubernetes/website/pull/62794): Performing a Rolling Update
+- [#62146](https://github.com/kubernetes/website/pull/62146): Using Minikube to Create a Cluster
 
-- [#9996](https://github.com/kubernetes-sigs/headlamp/pull/9996): Add 82 missing Arabic glossary terms
+**[Headlamp, the Kubernetes web UI (Kubernetes SIGs)](https://github.com/kubernetes-sigs/headlamp)**
+
+🔄 In review:
+
+- [#9996](https://github.com/kubernetes-sigs/headlamp/pull/9996): Add missing Arabic glossary terms
 - [#9950](https://github.com/kubernetes-sigs/headlamp/pull/9950): Fix incorrect Arabic glossary terms
-- [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations to the desktop app
+- [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations
+<!-- OSS:END -->
 
 ## 🚀 Projects
 
