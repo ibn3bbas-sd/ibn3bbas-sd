@@ -66,6 +66,12 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 - [#9996](https://github.com/kubernetes-sigs/headlamp/pull/9996): Add missing Arabic glossary terms
 - [#9950](https://github.com/kubernetes-sigs/headlamp/pull/9950): Fix incorrect Arabic glossary terms
 - [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations
+
+**[ubuntu/Tiling-Assistant](https://github.com/ubuntu/Tiling-Assistant)**
+
+🔄 In review:
+
+- [#516](https://github.com/ubuntu/Tiling-Assistant/pull/516): Add Arabic translation (130/130 strings)
 <!-- OSS:END -->
 
 ## 🚀 Projects
