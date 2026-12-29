@@ -24,7 +24,7 @@
 I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](https://www.wedosolutions.sa/) I run Kubernetes platforms on Oracle Cloud and Huawei Cloud, along with the networking, data and observability layers around them. I started in network engineering in 2013 and moved through Windows and Linux administration before DevOps, so I'm comfortable debugging from the switch port up to the pod.
 
 - 🔧 **Now:** building AI agents that investigate Kubernetes incidents and wait for a human to approve the fix
-- 🌍 **Open source:** translating the Kubernetes documentation into Arabic
+- 🌍 **Open source:** translating the Kubernetes documentation and the Headlamp UI into Arabic
 - 🎯 **Learning:** CKA, on the way to Kubestronaut
 - 💬 **Talk to me about:** Kubernetes, OCI, GitOps, observability and Arabic technical content
 
@@ -33,7 +33,7 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 | **Role** | Senior DevOps Engineer at WeDo Solutions |
 | **Background** | Networking → Windows → Linux → DevOps, since 2013 |
 | **Kubernetes** | OKE · CCE · AKS · OpenShift · Rancher |
-| **Open source** | [![Kubernetes docs PRs](https://img.shields.io/github/issues-search?query=author%3Aibn3bbas-sd%20repo%3Akubernetes%2Fwebsite%20is%3Apr&label=Kubernetes%20docs%20PRs&color=326CE5&logo=kubernetes&logoColor=white)](https://github.com/kubernetes/website/pulls?q=is%3Apr+author%3Aibn3bbas-sd) |
+| **Open source** | [![Kubernetes docs PRs](https://img.shields.io/github/issues-search?query=author%3Aibn3bbas-sd%20repo%3Akubernetes%2Fwebsite%20is%3Apr&label=Kubernetes%20docs%20PRs&color=326CE5&logo=kubernetes&logoColor=white)](https://github.com/kubernetes/website/pulls?q=is%3Apr+author%3Aibn3bbas-sd) [![Headlamp PRs](https://img.shields.io/github/issues-search?query=author%3Aibn3bbas-sd%20repo%3Akubernetes-sigs%2Fheadlamp%20is%3Apr&label=Headlamp%20PRs&color=326CE5&logo=kubernetes&logoColor=white)](https://github.com/kubernetes-sigs/headlamp/pulls?q=is%3Apr+author%3Aibn3bbas-sd) |
 | **Certifications** | CKAD · OCI DevOps Professional · OCI Multicloud Architect Professional |
 | **Languages** | Arabic (native) · English |
 
@@ -52,8 +52,15 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 
 **Kubernetes documentation, Arabic localization (SIG Docs)**, pull requests in review:
 
+- [#63007](https://github.com/kubernetes/website/pull/63007): Running Multiple Instances of Your App tutorial
 - [#62794](https://github.com/kubernetes/website/pull/62794): Performing a Rolling Update tutorial
 - [#62146](https://github.com/kubernetes/website/pull/62146): Using Minikube to Create a Cluster tutorial
+
+**Headlamp, the Kubernetes web UI (Kubernetes SIGs)**, Arabic interface, pull requests in review:
+
+- [#9996](https://github.com/kubernetes-sigs/headlamp/pull/9996): Add 82 missing Arabic glossary terms
+- [#9950](https://github.com/kubernetes-sigs/headlamp/pull/9950): Fix incorrect Arabic glossary terms
+- [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations to the desktop app
 
 ## 🚀 Projects
 
