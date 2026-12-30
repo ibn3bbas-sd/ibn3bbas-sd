@@ -70,6 +70,12 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 - [#9950](https://github.com/kubernetes-sigs/headlamp/pull/9950): Fix incorrect Arabic glossary terms
 - [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations
 
+**[cloudnative-pg/charts](https://github.com/cloudnative-pg/charts)**
+
+🔄 In review:
+
+- [#1137](https://github.com/cloudnative-pg/charts/pull/1137): fix(cluster): limit HA alerts to the cluster's own pods
+
 **[ubuntu/Tiling-Assistant](https://github.com/ubuntu/Tiling-Assistant)**
 
 🔄 In review:
