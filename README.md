@@ -64,10 +64,10 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 ✅ Merged:
 
 - [#9996](https://github.com/kubernetes-sigs/headlamp/pull/9996): Add missing Arabic glossary terms
+- [#9950](https://github.com/kubernetes-sigs/headlamp/pull/9950): Fix incorrect Arabic glossary terms
 
 🔄 In review:
 
-- [#9950](https://github.com/kubernetes-sigs/headlamp/pull/9950): Fix incorrect Arabic glossary terms
 - [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations
 
 **[cloudnative-pg/charts](https://github.com/cloudnative-pg/charts)**
