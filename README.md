@@ -68,6 +68,7 @@ I'm a Senior DevOps Engineer based in Riyadh, Saudi Arabia. At [WeDo Solutions](
 
 🔄 In review:
 
+- [#10174](https://github.com/kubernetes-sigs/headlamp/pull/10174): Keep schedule left-to-right in RTL languages
 - [#9949](https://github.com/kubernetes-sigs/headlamp/pull/9949): Add missing Arabic translations
 
 **[cloudnative-pg/charts](https://github.com/cloudnative-pg/charts)**
